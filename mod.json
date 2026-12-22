@@ -1,0 +1,12 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "decks.120fps",
+	"name": "120 FPS",
+	"developer": "decks",
+	"description": "Play Geometry Dash at up to 120 FPS on macOS, iOS and iPadOS with a 120 Hz display."
+}

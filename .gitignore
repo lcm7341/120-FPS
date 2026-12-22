@@ -1,0 +1,6 @@
+/build*/
+/.geode/
+.DS_Store
+*.geode
+*.dylib
+.clang-format
